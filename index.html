@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="Shanice">
+<meta name="description" content="Shan's Basement — personal art gallery, comic progress, and favorite music.">
+<meta name="keywords" content="gallery, art, stickers, video, Shanice">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shan's Basement — Shanice</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="stars"></div>
+<div class="twinkle"></div>
+<div class="big-star"></div>
+
+<header class="site-header">
+  <div class="header-content">
+    <img src="shanshanlogo.png" alt="Shan's Basement logo" class="header-img">
+    <div class="header-text">
+      <h1>Shan's Basement</h1>
+      <p class="tagline">art, comics &amp; late-night favorites</p>
+    </div>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <button class="nav-toggle" aria-expanded="false" aria-controls="site-menu">
+    Menu
+    <span class="bars"><span></span></span>
+  </button>
+  <ul id="site-menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="art.html">Basement</a></li>
+    <li><a href="https://shansbasement.myshopify.com/" target="_blank" rel="noopener">Store</a></li>
+    <li><a href="contact.html">About Me</a></li>
+  </ul>
+</nav>
+
+<div class="page-wrap">
+  <main>
+    <section class="gallery-grid">
+      <div class="gallery-box">
+        <h2>Check out my basement</h2>
+        <div class="gallery-items">
+          <a href="art.html" class="caja-link">
+            <figure class="caja">
+              <img src="sticker.jpeg" alt="Sticker made by me">
+              <figcaption>Sticker made by me</figcaption>
+            </figure>
+          </a>
+          <a href="art.html" class="caja-link">
+            <figure class="caja">
+              <img src="arte.png" alt="Recent art piece">
+              <figcaption>Recent art piece!</figcaption>
+            </figure>
+          </a>
+        </div>
+      </div>
+
+      <div class="gallery-box">
+        <h2>My blog</h2>
+        <div class="gallery-items">
+          <a href="music.html" class="caja-link">
+            <figure class="caja">
+              <video muted playsinline aria-label="My current fave! (blog)">
+                <source src="Musicafavorita.mp4" type="video/mp4">
+                Your browser doesn't support the video tag.
+              </video>
+              <figcaption>Current fave!</figcaption>
+            </figure>
+          </a>
+          <a href="comic.html" class="caja-link">
+            <figure class="caja">
+              <img src="Illustration49.png" alt="Comic progress image">
+              <figcaption>Comic progress!</figcaption>
+            </figure>
+          </a>
+        </div>
+      </div>
+
+      <div class="gallery-box">
+        <h2>Check out my store!</h2>
+        <div class="gallery-items">
+          <a href="https://shansbasement.myshopify.com/" class="caja-link" target="_blank" rel="noopener">
+            <figure class="caja">
+              <img src="arte 2.png" alt="Poster for sale">
+              <figcaption>Poster for sale</figcaption>
+            </figure>
+          </a>
+          <a href="https://shansbasement.myshopify.com/" class="caja-link" target="_blank" rel="noopener">
+            <figure class="caja">
+              <img src="sticker.jpeg" alt="Sticker for sale">
+              <figcaption>Sticker for sale</figcaption>
+            </figure>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p>Hello world! :)</p>
+</footer>
+
+<script src="nav.js"></script>
+</body>
+</html>
